@@ -12,7 +12,7 @@ public class ManchasSinaisTodasIguais {
         QualOAnoEQualAEstacaoVerao.praDepoisChegarAOsceENaoTerInformacao();
         // TODO: Este timeout foi usado para simular uma rede lenta. Mudar para 0 quando acabarem os
         // testes, senão fica tudo lentíssimo!
-        QualOAnoEQualAEstacaoVerao.ouveVozesMudeDeEstacaoEuTambemEuTambem(10_000);
+        QualOAnoEQualAEstacaoVerao.ouveVozesMudeDeEstacaoEuTambemEuTambem(0);
         QualOAnoEQualAEstacaoVerao.eSoMortesTodosMorremosEmForense();
         QualOAnoEQualAEstacaoVerao.estacoesRepetidas();
         QualOAnoEQualAEstacaoVerao.atoresEMentirasAham();

@@ -28,12 +28,6 @@ public class OndeFicaEssaDorDeQueMorreuASua {
 
     public static void qualALeucemiaOuArritmia() {
         System.out.println("Qual a leucemia ou arritmia");
-        // Atenção: Este ciclo de espera serve apenas para imitar um calculo demorado. Tem de ser removido
-        // antes de entregar. Caso contrario demora imenso tempo!
-        long fim = System.nanoTime() + 5000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void queNoTesteSaiu() {
@@ -46,3 +40,4 @@ public class OndeFicaEssaDorDeQueMorreuASua {
         ManchasSinaisTodasIguais.manchasSinaisTodasIguais();
     }
 }
+
